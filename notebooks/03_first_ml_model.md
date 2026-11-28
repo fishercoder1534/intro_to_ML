@@ -28,9 +28,9 @@ y = melbourne_data.Price
 ```
 
 ## Choosing "**_Features_**"
-The columns that are inputted into our model (and later used to make predictions) are called "features." In our case, those would be the columns used to determine the home price. Sometimes, you will use all columns except the target as features. Other times you'll be better off with fewer features.
+The columns that are inputted into our model (and later used to make predictions) are called "**_features_**." In our case, those would be the columns **_used to determine the home price_**. Sometimes, you will use **all columns except the target** as features. Other times you'll be better off with fewer features.
 
-For now, we'll build a model with only a few features. Later on you'll see how to iterate and compare models built with different features.
+For now, we'll _build a model with only a few features_. Later on you'll see how to iterate and compare models built with different features.
 
 We select multiple features by providing a list of column names inside brackets. Each item in that list should be a string (with quotes).
 
