@@ -61,6 +61,8 @@ from sklearn.model_selection import train_test_split
 # the random_state argument guarantees we get the same split every time we
 # run this script.
 train_X, val_X, train_y, val_y = train_test_split(X, y, random_state = 0)
+
+
 # Define model
 melbourne_model = DecisionTreeRegressor()
 # Fit model
@@ -74,6 +76,30 @@ print(mean_absolute_error(val_y, val_predictions))
 265806.91478373145
 ```
 This means your MAE is about $265k!
+
+### Understanding the Split Variables
+
+| Variable | Meaning | Role in Machine Learning |
+| :--- | :--- | :--- |
+| **`train_X`** | **Training features** | Input columns used to train the model. |
+| **`val_X`** | **Validation features** | Unseen input columns passed into `.predict()` to test generalization. |
+| **`train_y`** | **Training target** | Known target values corresponding to `train_X` used during `.fit()`. |
+| **`val_y`** | **Validation target** | Actual target values corresponding to `val_X` used to evaluate `val_predictions`. |
+
+#### How They Fit Together
+1. **Train:** `model.fit(train_X, train_y)` learns patterns from the training split.
+2. **Predict:** `val_predictions = model.predict(val_X)` generates predictions on unseen data.
+3. **Evaluate:** Compare `val_predictions` against `val_y` using `mean_absolute_error`.
+
+> **Note:** By default, `train_test_split` allocates 75% of data to training and 25% to validation, with `random_state` ensuring reproducibility.
+
+#### What `random_state` Does
+Setting `random_state=1` fixes the seed for the random number generator so `train_test_split` shuffles and partitions your data the exact same way every time you run the code.
+
+* **Without `random_state` (`None`):** Each run produces a different random shuffle, shifting which rows land in `train_X` and `val_X` and causing your validation MAE score to fluctuate.
+* **With `random_state=1` (or any integer):** The split is deterministic and reproducible, ensuring that changes in your MAE reflect actual model updates rather than a different data split.
+* **Choosing the number:** The specific integer (`0`, `1`, `42`, etc.) has no special mathematical meaning—any fixed integer locks in a consistent shuffle order.
+
 
 ## Wow!
 Your mean absolute error for the in-sample data was about 500 dollars. Out-of-sample it is more than 250,000 dollars.
