@@ -122,3 +122,5 @@ Making predictions for the following 5 houses:
 The predictions are
 [1035000. 1465000. 1600000. 1876000. 1636000.]
 ```
+
+Get hands-on by trying [this interactive module](https://www.kaggle.com/code/stevejsun/exercise-your-first-machine-learning-model/edit), it'll leave a much deeper impression on you, yeah!
