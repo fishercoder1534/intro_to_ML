@@ -55,4 +55,6 @@ print(mean_absolute_error(val_y, melb_preds))
 ## Conclusion
 There is likely room for further improvement, but this is a big improvement over the best decision tree error of 250,000. There are parameters which allow you to change the performance of the Random Forest much as we changed the maximum depth of the single decision tree. But one of the best features of Random Forest models is that they generally work reasonably even without this tuning.
 
+Again, go through this [iterative module](https://www.kaggle.com/code/stevejsun/exercise-random-forests/edit) to deepen your impression on this! You won't regret it! :) 
+
 
