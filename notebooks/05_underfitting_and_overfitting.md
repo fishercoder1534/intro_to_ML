@@ -17,4 +17,11 @@ On the flip side, if we make our tree very **shallow**, it doesn't divide up the
 
 At an extreme, if a tree divides houses into only 2 or 4, each group still has a wide variety of houses. Resulting predictions may be far off for most houses, even in the training data (and it will be bad in validation too for the same reason). When a model **fails to capture important distinctions** and **patterns** in the data, so it performs poorly even in training data, that is called **underfitting**.
 
+Since we care about accuracy on new data, which we estimate from our validation data, we want to find the **sweet spot** between underfitting and overfitting. Visually, we want the low point of the (red) validation curve in the figure below.
+
+![](../assets/images/mean_absolute_error.png)
+
+
+
+
 
