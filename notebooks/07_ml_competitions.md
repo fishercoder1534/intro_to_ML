@@ -1,0 +1,1 @@
+I've taken a pass on this module as it's good enough for me to grasp an intro to ML after going through the previous 6 modules.
