@@ -12,3 +12,24 @@ You'd first need to summarize the model quality into an understandable way. If y
 There are many metrics for summarizing model quality, but we'll start with one called **_Mean Absolute Error_** (also called **MAE**). Let's break down this metric starting with the last word, error.
 
 The prediction error for each house is:
+```jupyter
+error=actual−predicted
+```
+So, if a house cost $150,000 and you predicted it would cost $100,000 the error is $50,000.
+
+With the MAE metric, we take the **absolute** value of each error. This converts each error to a positive number. We then take the **average** of those absolute errors. This is our measure of model quality. In plain English, it can be said as
+```json
+On average, our predictions are off by about X.
+```
+To calculate MAE, we first need a model.
+
+Once we have a model, here is how we calculate the mean absolute error:
+```jupyter
+from sklearn.metrics import mean_absolute_error
+
+predicted_home_prices = melbourne_model.predict(X)
+mean_absolute_error(y, predicted_home_prices)
+```
+```json
+434.71594577146544
+```
