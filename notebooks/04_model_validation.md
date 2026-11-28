@@ -46,3 +46,31 @@ Since this pattern was derived from the training data, the model will appear **_
 But if **this pattern doesn't hold** when the model sees new data, the model would be very inaccurate when used in practice.
 
 Since models' **practical** value come from making predictions on **new data**, we measure performance on data that wasn't used to build the model. The most straightforward way to do this is to **exclude** some data from the **model-building** process, and then use those to test the model's accuracy **on data it hasn't seen before**. This data is called validation data.
+
+
+## Coding It
+The `scikit-learn` library has a function `train_test_split` to break up the data into two pieces. We'll use some of that data as training data to fit the model, and we'll use the **other** data as validation data to calculate mean_absolute_error.
+
+Here is the code:
+```jupyter
+from sklearn.model_selection import train_test_split
+
+# split data into training and validation data, for both features and target
+# The split is based on a random number generator. Supplying a numeric value to
+# the random_state argument guarantees we get the same split every time we
+# run this script.
+train_X, val_X, train_y, val_y = train_test_split(X, y, random_state = 0)
+# Define model
+melbourne_model = DecisionTreeRegressor()
+# Fit model
+melbourne_model.fit(train_X, train_y)
+
+# get predicted prices on validation data
+val_predictions = melbourne_model.predict(val_X)
+print(mean_absolute_error(val_y, val_predictions))
+```
+```json
+265806.91478373145
+```
+
+
