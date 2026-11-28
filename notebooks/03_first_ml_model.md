@@ -72,3 +72,28 @@ X.head()
 | **7** | 2 | 1.0 | 256.0 | -37.8060 | 144.9954 |
 
 Visually checking your data with these commands is an important part of a data scientist's job. You'll frequently find surprises in the dataset that deserve further inspection.
+
+
+## Building Your Model
+You will use the `scikit-learn` library to create your models. When coding, this library is written as `sklearn`, as you will see in the sample code. Scikit-learn is easily the most popular library for modeling the types of data typically stored in DataFrames.
+
+The steps to building and using a model are:
+* **Define**: What type of model will it be? A decision tree? Some other type of model? Some other parameters of the model type are specified too.
+* **Fit**: **Capture patterns** from provided data. This is the **heart of modeling**.
+* **Predict**: Just what it sounds like
+* **Evaluate**: Determine how accurate the model's predictions are.
+
+Here is an example of defining a decision tree model with scikit-learn and fitting it with the features and target variable.
+
+```jupyter
+from sklearn.tree import DecisionTreeRegressor
+
+# Define model. Specify a number for random_state to ensure same results each run
+melbourne_model = DecisionTreeRegressor(random_state=1)
+
+# Fit model
+melbourne_model.fit(X, y)
+```
+```json
+DecisionTreeRegressor(random_state=1)
+```
