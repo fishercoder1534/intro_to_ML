@@ -1,0 +1,1 @@
+Nothing much here, I played around on the [course website](https://www.kaggle.com/code/dansbecker/basic-data-exploration) to have gotten a feeling of DataFrame, nothing new for me
