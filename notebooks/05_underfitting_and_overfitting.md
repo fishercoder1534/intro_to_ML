@@ -85,6 +85,7 @@ Here's the takeaway: Models can suffer from either:
 
 We use **validation** data, which isn't used in model training, to measure a candidate model's accuracy. This lets us try many candidate models and keep the best one.
 
+Again, go through this hands-on [tutorial](https://www.kaggle.com/code/stevejsun/exercise-underfitting-and-overfitting/edit) to understand how to tune models to find the sweet spot between underfitting and overfitting, it'll leave a much deeper impression on you!
 
 
 
