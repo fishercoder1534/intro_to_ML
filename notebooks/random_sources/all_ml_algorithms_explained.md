@@ -32,25 +32,31 @@ flowchart TD
 ```mermaid
 flowchart LR
     subgraph Known_In [KNOWN]
-        I((Input))
+        direction TB
+        I((Input)) ~~~ I_desc["INPUT VARIABLES,<br/>INDEPENDENT VARIABLES,<br/>FEATURES"]
     end
     subgraph Unknown_Fn [UNKNOWN]
+        direction TB
         F[Function]
     end
     subgraph Known_Out [KNOWN]
-        O((Output))
+        direction TB
+        O((Output)) ~~~ O_desc["OUTPUT VARIABLES, TARGET,<br/>DEPENDENT VARIABLE, LABELS"]
     end
 
     I --> F --> O
+
+    style I_desc fill:none,stroke:none
+    style O_desc fill:none,stroke:none
 ```
 
 ## Overview
 
 | Component | Status | Terminology |
 | :--- | :--- | :--- |
-| **Input** | Known | Input Variables, Independent Variables, Features ($X$) |
-| **Function** | Unknown | Mapping Function / Model ($f(X)$) |
-| **Output** | Known | Output Variables, Target, Dependent Variable, Labels ($Y$) |
+| **Input** | Known | Input Variables, Independent Variables, Features (`X`) |
+| **Function** | Unknown | Mapping Function / Model (`f(X)`) |
+| **Output** | Known | Output Variables, Target, Dependent Variable, Labels (`Y`) |
 
 ## Key Breakdown
 
@@ -59,7 +65,7 @@ flowchart LR
   * **Role:** The observed data fed into the model.
 
 * **Function** *(Unknown)*
-  * **Role:** The underlying relationship or mapping rule ($Y = f(X)$) that the learning algorithm approximates from the known input-output pairs.
+  * **Role:** The underlying relationship or mapping rule (`Y = f(X)`) that the learning algorithm approximates from the known input-output pairs.
 
 * **Output** *(Known)*
   * **Also known as:** Output Variables, Target, Dependent Variable, Labels.
