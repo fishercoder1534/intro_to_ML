@@ -25,3 +25,43 @@ flowchart TD
 * **Unsupervised Learning** *(Data Driven)*
     * **Data:** Uses **Unlabelled Data** (raw inputs without predefined categories).
     * **Goal:** Discover hidden patterns, groupings, or underlying structure directly from the data (such as clustering or dimensionality reduction).
+
+
+## Supervised Learning
+
+```mermaid
+flowchart LR
+    subgraph Known_In [KNOWN]
+        I((Input))
+    end
+    subgraph Unknown_Fn [UNKNOWN]
+        F[Function]
+    end
+    subgraph Known_Out [KNOWN]
+        O((Output))
+    end
+
+    I --> F --> O
+```
+
+## Overview
+
+| Component | Status | Terminology |
+| :--- | :--- | :--- |
+| **Input** | Known | Input Variables, Independent Variables, Features ($X$) |
+| **Function** | Unknown | Mapping Function / Model ($f(X)$) |
+| **Output** | Known | Output Variables, Target, Dependent Variable, Labels ($Y$) |
+
+## Key Breakdown
+
+* **Input** *(Known)*
+  * **Also known as:** Input Variables, Independent Variables, Features.
+  * **Role:** The observed data fed into the model.
+
+* **Function** *(Unknown)*
+  * **Role:** The underlying relationship or mapping rule ($Y = f(X)$) that the learning algorithm approximates from the known input-output pairs.
+
+* **Output** *(Known)*
+  * **Also known as:** Output Variables, Target, Dependent Variable, Labels.
+  * **Role:** The ground-truth answers used to train and evaluate the function.
+
