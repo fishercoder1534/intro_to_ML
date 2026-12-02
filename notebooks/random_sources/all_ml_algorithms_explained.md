@@ -50,7 +50,7 @@ flowchart LR
     style O_desc fill:none,stroke:none
 ```
 
-## Overview
+### Overview
 
 | Component | Status | Terminology |
 | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ flowchart LR
 | **Function** | Unknown | Mapping Function / Model (`f(X)`) |
 | **Output** | Known | Output Variables, Target, Dependent Variable, Labels (`Y`) |
 
-## Key Breakdown
+### Key Breakdown
 
 * **Input** *(Known)*
   * **Also known as:** Input Variables, Independent Variables, Features.
@@ -71,3 +71,5 @@ flowchart LR
   * **Also known as:** Output Variables, Target, Dependent Variable, Labels.
   * **Role:** The ground-truth answers used to train and evaluate the function.
 
+### Linear Regression: the Mother of all ML Algorithms
+Linear regression is a supervised machine learning algorithm that predicts a continuous numeric output from one or more input features by fitting a **straight line** (or hyperplane)
