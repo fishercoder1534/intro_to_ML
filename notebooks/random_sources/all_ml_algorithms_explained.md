@@ -73,3 +73,13 @@ flowchart LR
 
 ### Linear Regression: the Mother of all ML Algorithms
 Linear regression is a supervised machine learning algorithm that predicts a continuous numeric output from one or more input features by fitting a **straight line** (or hyperplane)
+
+### Logistic Regression
+
+### K Nearest Neighbors Algorithm (KNN)
+This one can be used for both **Regression** and **Classification**.
+
+Non-Parametric Algorithm
+
+### Support Vector Machine (SVM)
+* Draw decision boundary
