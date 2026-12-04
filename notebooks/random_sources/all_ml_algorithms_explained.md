@@ -83,3 +83,21 @@ Non-Parametric Algorithm
 
 ### Support Vector Machine (SVM)
 * Draw decision boundary
+
+
+
+## Unsupervised Learning
+* unlabeled data
+* trying to find potential clustering
+
+
+### K-Means Clustering
+* `k` is a hyperparameter, stands for the number of clusters
+
+### Principal Component Analysis (PCA)
+
+
+## Appendix:
+scikit-learn machine learning algorithms cheat sheet
+
+![](../../assets/images/scikit-learn_machine_learning_algos_cheat_sheet.png)
