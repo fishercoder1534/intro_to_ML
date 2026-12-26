@@ -100,4 +100,4 @@ Non-Parametric Algorithm
 ## Appendix:
 scikit-learn machine learning algorithms cheat sheet
 
-![](../../assets/images/scikit-learn_machine_learning_algos_cheat_sheet.png)
+![](../../assets/images/scikit-learn_machine_learning_algos_cheat_sheet_cleaned.png)
